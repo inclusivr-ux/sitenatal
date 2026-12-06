@@ -215,10 +215,6 @@
 /* boneco de neve de pé no canto esquerdo do chão do bloco "baixar as cartas (PDF)" */
 .natal .natal-boneco--chao { width: 92px; height: 115px; right: auto; left: clamp(20px, 5vw, 84px); }
 @media (max-width: 759px) { .natal .natal-boneco--chao { width: 66px; height: 82px; left: 12px; } }
-/* gorrinho de Papai Noel na letra R da logo do rodapé */
-.natal .logo-natal { position: relative; display: block; line-height: 0; flex: 0 0 auto; }
-.natal .logo-natal::after { content: ""; position: absolute; left: 84%; top: 85.8%; width: 17%; aspect-ratio: 220 / 140; transform: rotate(9deg); pointer-events: none; background: url("../img/natal/gorro-papai-noel.svg") center / 100% 100% no-repeat; filter: drop-shadow(0 1px 1px rgba(0, 0, 0, .4)); }
-@media print { .logo-natal::after { display: none !important; } }
 @media print { .natal [class*="natal-"] { display: none !important; } }
 @media (max-width: 759px) { .natal .natal-bandeirolas { height: 34px; background-size: 120px 34px; } }
 

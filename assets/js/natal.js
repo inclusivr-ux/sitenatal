@@ -47,15 +47,6 @@
     return el;
   }
 
-  /* logo do rodapé: embrulho para o gorrinho ficar em cima da letra R (a logo escura pode já estar dentro do .holo-marca) */
-  var alvoLogo = document.querySelector('.rodape__marca .holo-marca') || document.querySelector('.rodape__marca > .marca-escura');
-  if (alvoLogo) {
-    var embrulho = document.createElement('span');
-    embrulho.className = 'logo-natal';
-    alvoLogo.parentNode.insertBefore(embrulho, alvoLogo);
-    embrulho.appendChild(alvoLogo);
-  }
-
   /* placa piscante "Promo de Natal!" nos botões de compra pequenos (cabeçalho e menu do celular) */
   var placa = camp.placaNatal || 'Promo de Natal!';
   var nomes = document.querySelectorAll('.botao--sm [data-campanha-nome]');
