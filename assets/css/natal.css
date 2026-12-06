@@ -159,7 +159,7 @@
   background: url("../img/natal/azevinho.svg") center / 100% 100% no-repeat; filter: drop-shadow(0 1px 1px rgba(0, 0, 0, .4));
 }
 /* neve no alto dos cartões do futuro, do carrossel e das novidades */
-.natal .futuro__item::before, .natal .post-cartao::before, .natal .carrossel picture::before {
+.natal .futuro__item::before, .natal .carrossel picture::before {
   content: ""; position: absolute; z-index: 2; left: 0; right: 0; top: 0; height: 14px; pointer-events: none; background: url("../img/natal/neve-topo.svg") repeat-x 0 0 / 120px 14px;
 }
 .natal .carrossel picture { position: relative; }
@@ -167,10 +167,6 @@
 .natal .publico::after {
   content: ""; position: absolute; right: 14px; top: -18px; width: 54px; height: 41px; pointer-events: none; transform: rotate(6deg);
   background: url("../img/natal/laco-vermelho.svg") center / 100% 100% no-repeat; filter: drop-shadow(0 2px 2px rgba(0, 0, 0, .3));
-}
-.natal .post-cartao::after {
-  content: ""; position: absolute; right: 8px; bottom: 8px; width: 40px; height: 27px; pointer-events: none; z-index: 2;
-  background: url("../img/natal/azevinho.svg") center / 100% 100% no-repeat; filter: drop-shadow(0 1px 1px rgba(0, 0, 0, .35));
 }
 /* coroa de Natal no cartão da newsletter */
 .natal .newsletter::after {
@@ -202,13 +198,7 @@
   background-size: 40px 62px, 34px 53px, 40px 62px, 8px 8px, 8px 8px, 100% 1.5px;
   background-position: 9% 2px, 50% 2px, 91% 2px, 0 0, 100% 0, 0 3px; filter: drop-shadow(0 2px 2px rgba(0, 0, 0, .3)); }
 @media (max-width: 759px) { .natal .natal-meias { left: 38%; width: 56%; } .natal .natal-presentes { width: 88px; height: 69px; } }
-/* ---------- rodada 14: blog com variedade, gorro na logo e boneco de neve ---------- */
-/* os cartões de post se revezam: neve e azevinho / biscoito de gengibre / toquinha de Papai Noel / floco de neve */
-.natal li:not(:nth-child(4n+1)) > .post-cartao::before { content: none; }
-.natal li:nth-child(4n+2) > .post-cartao::after, .natal li:nth-child(4n+3) > .post-cartao::after, .natal li:nth-child(4n+4) > .post-cartao::after { right: 12px; bottom: 10px; top: auto; left: auto; }
-.natal li:nth-child(4n+2) > .post-cartao::after { width: 34px; height: 41px; background-image: url("../img/natal/biscoito.svg"); transform: rotate(9deg); }
-.natal li:nth-child(4n+3) > .post-cartao::after { width: 52px; height: 33px; background-image: url("../img/natal/gorro-papai-noel.svg"); transform: rotate(-8deg); filter: drop-shadow(0 2px 2px rgba(0, 0, 0, .3)); }
-.natal li:nth-child(4n+4) > .post-cartao::after { width: 40px; height: 40px; background-image: url("../img/natal/floco-grande.svg"); filter: drop-shadow(0 1px 2px rgba(29, 95, 168, .35)); }
+/* ---------- rodada 14: gorro na logo e boneco de neve ---------- */
 /* gorrinho de Papai Noel na letra R da logo do menu */
 .natal .topo__marca { position: relative; }
 .natal .topo__marca::after { content: ""; position: absolute; left: 88.5%; top: 11%; width: 13.5%; aspect-ratio: 220 / 140; transform: rotate(9deg); pointer-events: none; background: url("../img/natal/gorro-papai-noel.svg") center / 100% 100% no-repeat; filter: drop-shadow(0 1px 1px rgba(0, 0, 0, .4)); }
@@ -265,3 +255,6 @@
 .natal .natal-flocos-fundo--cheio { left: 0; right: 0; width: auto; top: 0; bottom: 0; height: auto; background-size: 900px 239px; background-repeat: repeat; opacity: .6; }
 .natal .futuro > .container, .natal #produtos > .container { position: relative; z-index: 1; }
 @media (max-width: 759px) { .natal .natal-flocos-fundo--cheio { width: auto; height: auto; background-size: 620px 165px; opacity: .45; } }
+/* gorro da logo do menu: brilha junto com a logo (mesmo brilho do passar do mouse e do foco) */
+.natal .topo__marca::after { transition: filter .4s var(--curva); }
+.natal .topo__marca:hover::after, .natal .topo__marca:focus-visible::after { filter: drop-shadow(0 0 3px rgba(255, 255, 255, .85)) drop-shadow(0 0 10px rgba(49, 245, 255, .95)) drop-shadow(0 0 24px rgba(49, 245, 255, .7)); }
