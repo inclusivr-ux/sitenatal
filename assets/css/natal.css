@@ -16,7 +16,7 @@
 /* Seu Zé já tem chapéu: ele ganha um ramo de azevinho na fita do chapéu de palha */
 .natal .gorro--ze { left: 24%; top: 7%; width: 25%; transform: rotate(-9deg); transform-origin: 50% 50%; }
 /* Aia: gorro de Papai Noel com contorno, pompom e pelo branco */
-.natal .gorro--aia { left: 43%; top: 3%; width: 37%; transform: rotate(-7deg); transform-origin: 50% 85%; }
+.natal .gorro--aia { left: 43%; top: -2%; width: 37%; transform: rotate(-7deg); transform-origin: 50% 85%; }
 .natal .gorro--onca { left: 30%; top: 17%; width: 48%; transform: rotate(-5deg); transform-origin: 50% 30%; z-index: 3; }
 .natal .abelha .gorro--abelha { inset: auto; left: 21%; top: 13%; width: 52%; height: auto; transform: rotate(-10deg); transform-origin: 50% 85%; z-index: 3; }
 
