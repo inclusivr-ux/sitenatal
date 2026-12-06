@@ -9,7 +9,6 @@
   <path d="M800 360C818 410 818 470 806 540C846 500 892 420 884 330C872 280 840 240 800 220Z" fill="#d81a18" opacity=".55"/>
   <!-- aba branca -->
   <path d="M132 522C114 440 114 360 150 306C260 242 520 236 690 300C760 328 800 360 816 402C836 462 826 522 800 572C700 500 552 442 420 436C300 436 200 470 146 524Z" fill="#fbfcff" stroke="#1b1b1b" stroke-width="12" stroke-linejoin="round"/>
-  <path d="M146 524C200 470 300 436 420 436C552 442 700 500 800 572C812 540 818 514 820 482C700 468 560 444 420 452C300 458 208 484 146 524Z" fill="#dde2ee"/>
   <path d="M146 524C200 470 300 436 420 436C552 442 700 500 800 572" stroke="#1b1b1b" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M226 330C250 300 330 288 410 296C380 322 300 340 240 366Z" fill="#e9edf6"/>
   <ellipse cx="196" cy="378" rx="22" ry="14" fill="#e9edf6" transform="rotate(30 196 378)"/>
