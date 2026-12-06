@@ -135,7 +135,7 @@
 /* enfeites pendurados por fios (bolinhas; estrelinhas, pinheirinhos e floquinhos): cada fio nasce onde o branco começa.
    --h = altura da neve do bloco inicial (a borda ondulada); --g = altura da borda de neve naquele ponto, no desenho de 400x40. Em borda reta, --h vale 0. */
 .natal-pend { display: none; }
-.natal .natal-pend { display: block; position: absolute; z-index: 1; left: 0; right: 0; top: 0; height: 0; pointer-events: none; clip-path: inset(-400px 0 -400px 0); --h: 0px; }
+.natal .natal-pend { display: block; position: absolute; z-index: 1; left: 0; right: 0; top: 0; height: 0; pointer-events: none; clip-path: inset(-400px 0 -400px 0); overflow-x: clip; --h: 0px; }
 .natal .natal-pend--onda { --h: clamp(20px, 3.4vw, 42px); }
 .natal .natal-pend__i { position: absolute; left: calc(var(--x) - 17.5px); top: calc(-1px - var(--h) + var(--h) * var(--g, 0) / 40); width: 35px; height: 67px; background: no-repeat center top / 100% 100%; }
 .natal .natal-pend--onda .natal-pend__i { top: calc(-2px - var(--h) + var(--h) * var(--g, 0) / 40); }
@@ -258,3 +258,5 @@
 /* gorro da logo do menu: brilha junto com a logo (mesmo brilho do passar do mouse e do foco) */
 .natal .topo__marca::after { transition: filter .4s var(--curva); }
 .natal .topo__marca:hover::after, .natal .topo__marca:focus-visible::after { filter: drop-shadow(0 0 3px rgba(255, 255, 255, .85)) drop-shadow(0 0 10px rgba(49, 245, 255, .95)) drop-shadow(0 0 24px rgba(49, 245, 255, .7)); }
+/* a página não anda para o lado no celular: os enfeites que passam da largura da tela são cortados (sem criar rolagem horizontal) */
+html.natal, .natal body { overflow-x: clip; }
