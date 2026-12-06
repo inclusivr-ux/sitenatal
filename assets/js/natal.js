@@ -133,7 +133,7 @@
     if (frase) {
       var boas = document.createElement('p');
       boas.className = 'rodape__natal';
-      boas.textContent = 'Boas festas da equipe InclusiVR!';
+      boas.textContent = 'Feliz Natal da equipe InclusiVR!';
       frase.parentNode.insertBefore(boas, frase.nextSibling);
     }
   }

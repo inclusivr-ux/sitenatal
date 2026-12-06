@@ -18,5 +18,5 @@ Livro por R$ 99,90 com o cupom IGOR ("de R$ 149,90"), configurada em `campanha` 
 - Aprovação do Igor sobre as ilustrações (gorro da Aia, azevinho do Seu Zé, cachecol da onça, chifres do urso) e da equipe sobre o gorro na logo.
 - Pausa das luzinhas que piscam (critério de acessibilidade WCAG 2.2.2).
 - Preço da loja (R$ 179,90 com cupom de R$ 80) diferente do "de R$ 149,90" do site.
-- Confirmar as datas da campanha e o texto "Boas festas da equipe InclusiVR!".
+- Confirmar as datas da campanha e o texto "Feliz Natal da equipe InclusiVR!".
 - A loja (loja.inclusivr.com.br) ainda não tem a camada de Natal.

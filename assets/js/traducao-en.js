@@ -29,7 +29,7 @@
     "Black November": "Black November",
     "Natal": "Christmas",
     "Promo de Natal!": "Christmas sale!",
-    "Boas festas da equipe InclusiVR!": "Happy holidays from the InclusiVR team!",
+    "Feliz Natal da equipe InclusiVR!": "Merry Christmas from the InclusiVR team!",
     "Natal em Signária": "Christmas in Signária",
     "Para chegar antes do Natal, o último dia para pedir é A CONFIRMAR.": "To arrive before Christmas, the last day to order is TO BE CONFIRMED.",
     "R$ 99,90": "R$ 99.90",
